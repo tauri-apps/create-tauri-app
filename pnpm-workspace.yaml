@@ -8,3 +8,4 @@ allowBuilds:
 
 overrides:
   undici@>=7.0.0 <7.30.1: ^7.30.1
+  ws@>=8.0.0 <8.23.0: ^8.23.0
