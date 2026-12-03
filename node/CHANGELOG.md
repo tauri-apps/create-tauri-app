@@ -1,5 +1,14 @@
 # Changelog
 
+## [4.8.1]
+
+- [`54f6a1e`](https://www.github.com/tauri-apps/create-tauri-app/commit/54f6a1e468e177a11e678bceb759acecae994896) ([#1030](https://www.github.com/tauri-apps/create-tauri-app/pull/1030) by [@vasfvitor](https://www.github.com/tauri-apps/create-tauri-app/../../vasfvitor)) Update `svelte` and `svelte-ts` templates to SvelteKit 3.
+- [`58ee616`](https://www.github.com/tauri-apps/create-tauri-app/commit/58ee616e5ff620cc9694ee10b34930978d1a4958) ([#1031](https://www.github.com/tauri-apps/create-tauri-app/pull/1031) by [@vasfvitor](https://www.github.com/tauri-apps/create-tauri-app/../../vasfvitor)) Use Rust 2021 edition for Tauri v1 templates
+
+### Dependencies
+
+- Upgraded to `create-tauri-app@4.8.1`
+
 ## [4.7.5]
 
 ### Dependencies
