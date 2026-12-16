@@ -35,6 +35,30 @@ export default {
       const tag = searchParams.get("tag");
       const arch = searchParams.get("arch");
       const ext = searchParams.get("ext");
+      const supportedArchitectures = [
+        "aarch64-apple-darwin",
+        "x86_64-apple-darwin",
+        "armv7-unknown-linux-gnueabihf",
+        "aarch64-unknown-linux-gnu",
+        "aarch64-unknown-linux-musl",
+        "x86_64-unknown-linux-gnu",
+        "x86_64-unknown-linux-musl",
+        "x86_64-pc-windows-msvc",
+        "aarch64-pc-windows-msvc",
+        "i686-pc-windows-msvc",
+      ];
+      const isWindows = arch?.endsWith("-pc-windows-msvc");
+
+      if (
+        !tag ||
+        !/^create-tauri-app-v\d+\.\d+\.\d+$/.test(tag) ||
+        !supportedArchitectures.includes(arch) ||
+        ext !== (isWindows ? ".exe" : "")
+      ) {
+        return new Response("Invalid tag, architecture, or extension", {
+          status: 400,
+        });
+      }
 
       const res = await fetch(
         `https://github.com/tauri-apps/create-tauri-app/releases/download/${tag}/create-tauri-app-${arch}${ext}`,
