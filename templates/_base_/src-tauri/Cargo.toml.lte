@@ -12,7 +12,6 @@ edition = "{% if v2 %}2024{% else %}2021{% endif %}"
 # to make the lib name unique and wouldn't conflict with the bin name.
 # This seems to be only an issue on Windows, see https://github.com/rust-lang/cargo/issues/8519
 name = "{% lib_name %}"
-crate-type = ["staticlib", "cdylib", "rlib"]
 
 {% endif %}{% if v1 %}[build-dependencies]
 tauri-build = { version = "1", features = [] }
