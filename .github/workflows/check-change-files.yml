@@ -43,5 +43,5 @@ jobs:
               - added|modified: '.changes/*.md'
 
       - name: check
-        run: node ./.scripts/ci/check-change-files.js ${{ steps.filter.outputs.changes_files }}
+        run: node ./.scripts/check-change-files.js ${{ steps.filter.outputs.changes_files }}
         if: ${{ steps.filter.outputs.changes == 'true' }}
